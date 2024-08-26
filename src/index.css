@@ -1,3 +1,10 @@
+:root{
+  --main-bg-color: #EEEEEE;
+  --secondary-bg-color: #508C9B;
+  --main-text-color: #201E43;
+  --secondary-text-color:#134B70;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -5,6 +12,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: var(--main-bg-color);
 }
 
 code {

@@ -1,0 +1,16 @@
+header{
+    background-color: var(--secondary-bg-color);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1{
+    margin: 0 auto;
+    color: var(--main-text-color);
+    font-size: 50px;
+}
