@@ -6,7 +6,7 @@ import spinner from "../../icons/spinner-ios.svg";
 
 function TaskList({list}){
 
-    const [taskList, setTaskList] = useState(list);
+ 
 
     function prioritySelect(priorityNum){
         switch(priorityNum){
@@ -50,9 +50,9 @@ function TaskList({list}){
     return(
         <div className="task-list">
             {
-                taskList != undefined ?
-                taskList.map(item => (
-                    <div className={`task-item`}>
+                list != undefined ?
+                list.map(item => (
+                    <div className={`task-item`} key={item.id}>
                         <div className="task-title">
                             <h2>{item.title}</h2>
                             <img src={item.isComplete == true ? completeIcon : incompleteIcon}/>
