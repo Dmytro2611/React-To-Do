@@ -48,10 +48,10 @@ function MainForm() {
       description: description,
       date: date,
       time: time,
-      priority: priority,
+      priority: parseInt(priority),
       isComplete: false
     }
-    setTaskList([...taskList,newTask]); 
+    setTaskList([...taskList, newTask]);
   }
 
   return (

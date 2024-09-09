@@ -11,13 +11,13 @@ function TaskList({list}){
     function prioritySelect(priorityNum){
         switch(priorityNum){
             case 1:
-                return "Important";
+                return "important";
                 break;
             case 2: 
-                return "Medium";
+                return "medium";
                 break;
             case 3:
-                return "Not important";
+                return "not-important";
                 break;
         }
     }
@@ -52,7 +52,7 @@ function TaskList({list}){
             {
                 list != undefined ?
                 list.map(item => (
-                    <div className={`task-item`} key={item.id}>
+                    <div className={`task-item ${prioritySelect(item.priority)}`} key={item.id}>
                         <div className="task-title">
                             <h2>{item.title}</h2>
                             <img src={item.isComplete == true ? completeIcon : incompleteIcon}/>

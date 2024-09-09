@@ -11,10 +11,17 @@
     border-radius: 10px;
     padding: 10px;
     border-left-width: 5px;
-    border-left-color: red;
     background-color: white;
   }
-  
+  .important{
+    border-left-color: red;
+  }
+  .medium{
+    border-left-color: rgb(255, 149, 78);
+  }
+  .not-important{
+    border-left-color:rgb(44, 73, 0);
+  }
   .task-title{
     display: flex;
     flex-direction: row;
