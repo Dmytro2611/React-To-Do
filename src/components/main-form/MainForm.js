@@ -88,7 +88,7 @@ function MainForm() {
           <button type="submit">Create</button>
         </div>
       </form>
-      <TaskList list={taskList} />
+      <TaskList list={taskList}  updateTaskList={setTaskList}/>
 
     </>
   );
